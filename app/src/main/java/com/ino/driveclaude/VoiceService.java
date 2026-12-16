@@ -74,7 +74,7 @@ public class VoiceService extends Service implements RecognitionListener, TextTo
     private HeartRate heart;
     private final List<String> pendingSay = new ArrayList<>();
     static final String EXTRA_RUN = "run";
-    private static final Pattern RUN_START = Pattern.compile(".*(ランニング(モード)?(を)?(開始|スタート|始め)|走(ります|る|ってくる)|ジョギング(を)?(開始|始め)).*");
+    private static final Pattern RUN_START = Pattern.compile(".*(ランニング(モード)?(を)?(開始|スタート|始め)|ジョギング(を)?(開始|始め)).*|^(じゃあ|では)?(今から|これから|そろそろ|ちょっと)?(走ります|走る|走ってくる|走ってきます)(ね|よ)?[。!！]?$");
     private static final Pattern RUN_STOP = Pattern.compile(".*(ランニング(モード)?(を)?(終了|終わり|やめ|止め)|走り終わ|走るのやめ).*");
     private static final Pattern RUN_STATUS = Pattern.compile(".*(ペース|何キロ|距離|心拍|タイム).*");
 
